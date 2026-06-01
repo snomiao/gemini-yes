@@ -73,7 +73,7 @@
     "strip-ansi-control-characters": "^2.0.0",
     "terminal-render": "^1.1.0",
     "tsx": "^4.20.3",
-    "vitest": "^3.2.4",
+    "vitest": "^4.1.8",
     "yargs": "^18.0.0"
   },
   "peerDependencies": {
